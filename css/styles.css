@@ -162,7 +162,7 @@ hr {
   display: grid;
   grid-template-columns: repeat(3, 1fr); 
   gap: 40px;
-  width: 90%; 
+  width: 80%; 
   justify-self: center; 
 }
 
