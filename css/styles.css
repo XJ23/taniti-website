@@ -28,9 +28,10 @@ header {
   align-items: center;
   gap: 15px;
   flex-shrink: 0;
+  margin-bottom: 0px;
 }
 
-.brand h1 {
+.brand H1 {
   font-size: 52px;
   margin-left: 10px;
   color: #003B6D;
@@ -81,11 +82,11 @@ header {
 
 /* Tablet: tighten spacing */
 @media (max-width: 900px) {
-  .main-nav {
+  .nav-links {
     gap: 16px;
   }
 
-  .main-nav a:not(:last-child)::after {
+  .nav-links a:not(:last-child)::after {
     right: -8px;
   }
 }
@@ -102,7 +103,7 @@ header {
     justify-content: center;
   }
 
-  .main-nav {
+  .nav-links {
     justify-content: center;
   }
 
@@ -162,7 +163,7 @@ hr {
   display: grid;
   grid-template-columns: repeat(3, 1fr); 
   gap: 40px;
-  width: 80%; 
+  width: 90%; 
   justify-self: center; 
 }
 
@@ -180,12 +181,6 @@ hr {
   gap: 2rem;
 }
 
-@media (max-width: 768px) {
-  .grid-item2 {
-    grid-template-columns: 1fr;
-  }
-
-
 .grid-item2 img {
   width: 100%;
   display: block;
@@ -195,6 +190,11 @@ hr {
   grid-column: 1 / 4;
   grid-row: 3;
 }
+
+@media (max-width: 768px) {
+  .grid-item2 {
+    grid-template-columns: 1fr;
+  }
 }
 
 .grid-footer {
