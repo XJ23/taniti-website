@@ -202,6 +202,7 @@ hr {
     display: flex;
     flex-direction: column;
     align-items: center;
+    gap: 10px;
 }
 
 .lodging-action img {
@@ -209,6 +210,37 @@ hr {
   height: 140px;
   border-radius: 10px;
 }
+
+.food-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    width: 90%;
+    margin: auto;
+}
+
+.food-info {
+    padding: 10px;
+}
+
+.food-card {
+    display: grid;
+    gap: 40px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.card img {
+    width: 220px;
+    height: auto;
+    border-radius: 10px;
+}
+
 
 /* ------------------------------------------
    RESPONSIVE BREAKPOINTS
@@ -258,11 +290,14 @@ hr {
   .lodging-card {
         grid-template-columns: 1fr;
     }
+
+    .restaurant-layout {
+        grid-template-columns: 1fr;
+    }
+
 }
 
-@media (max-width: 768px) {
-  
-}
+
 
 
 
