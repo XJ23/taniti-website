@@ -185,6 +185,32 @@ hr {
   margin-left: auto;
 }
 
+.lodging-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 90%;
+    justify-self: center;
+}
+
+.lodging-card {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+}
+
+.lodging-action {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.lodging-action img {
+  width: 220px;
+  height: 140px;
+  border-radius: 10px;
+}
+
 /* ------------------------------------------
    RESPONSIVE BREAKPOINTS
    ------------------------------------------ */
