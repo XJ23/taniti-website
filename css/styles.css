@@ -245,6 +245,58 @@ hr {
   margin-bottom: 40px;
 }
 
+.directory {
+    width: 90%;
+    max-width: 1100px;
+    margin: 2rem auto 4rem;
+}
+
+.directory h1 {
+    margin-bottom: .5rem;
+}
+
+.directory-intro {
+    margin-bottom: 2rem;
+    color: #555;
+}
+
+.directory-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,.08);
+}
+
+.directory-card h2 {
+    margin-bottom: 1.5rem;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: .5rem;
+}
+
+.directory-card h3:not(:first-of-type) {
+    border-top: 1px solid #e6e6e6;
+    padding-top: 1.5rem;
+}
+
+.directory-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 12rem;
+    row-gap: .75rem;
+}
+
+.directory-list span:nth-child(even) {
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.directory-entry {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    column-gap: .75rem;
+}
+
 
 /* ------------------------------------------
    RESPONSIVE BREAKPOINTS
@@ -262,7 +314,7 @@ hr {
 }
 
 /* Mobile: stack layout */
-@media (max-width: 600px) {
+@media (max-width: 700px) {
   .site-header {
     flex-direction: column;
     align-items: stretch;
@@ -275,6 +327,7 @@ hr {
 
   .nav-links {
     justify-content: center;
+    flex-wrap: wrap;
   }
 
   .search {
@@ -297,6 +350,21 @@ hr {
 
     .restaurant-layout {
         grid-template-columns: 1fr;
+    }
+
+    .directory-card {
+        padding: 1.5rem;
+    }
+
+    .directory-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 1rem 2rem;
+    }
+
+    .directory-list span:nth-child(even) {
+        margin-bottom: 1rem;
+        color: #666;
     }
 
 }
