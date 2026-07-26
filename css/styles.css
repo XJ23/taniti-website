@@ -141,10 +141,11 @@ hr {
 }
 
 .grid-item2 img {
-  max-height: 250px;
+  max-height: 220px;
   width: auto;
   object-fit: cover;
   display: block;
+  border-radius: 10px;
 }
 
 .grid-item3 {
