@@ -211,7 +211,7 @@ hr {
   border-radius: 10px;
 }
 
-.food-container {
+.grid-container2 {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 20px;
@@ -219,11 +219,11 @@ hr {
     margin: auto;
 }
 
-.food-info {
+.container2-info {
     padding: 10px;
 }
 
-.food-card {
+.container2-card {
     display: grid;
     gap: 40px;
 }
@@ -239,6 +239,10 @@ hr {
     width: 220px;
     height: auto;
     border-radius: 10px;
+}
+
+.cta {
+  margin-bottom: 40px;
 }
 
 
