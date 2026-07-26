@@ -81,7 +81,6 @@ p {
   margin-top: 20px;
 }
 
-
 hr {
     border: none;
     width: 90%;
@@ -141,7 +140,7 @@ hr {
 }
 
 .grid-item2 img {
-  max-height: 220px;
+  max-height: 200px;
   width: auto;
   object-fit: cover;
   display: block;
@@ -251,12 +250,18 @@ hr {
     width: 100%;
     max-width: 300px;
   }
-}
 
-@media (max-width: 768px) {
   .grid-item2 {
     grid-template-columns: 1fr;
   }
+
+  .lodging-card {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+  
 }
 
 
