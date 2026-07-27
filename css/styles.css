@@ -32,10 +32,11 @@ header {
   text-decoration: none;
 }
 
-.brand H1 {
+.brand h1 {
   font-size: 52px;
   margin-left: 10px;
   color: #003B6D;
+  margin: 0;
 }
 
 .logo {
@@ -59,22 +60,6 @@ header {
 
 .nav-links a:hover{
     text-decoration: underline;
-}
-
-.search {
-  display: flex;
-  gap: 8px;
-  flex-shrink: 0;
-}
-
-.search input {
-  flex: 1;
-  padding: 8px;
-  width: 300px;
-}
-
-.search button {
-  padding: 8px 12 px;
 }
 
 p {
