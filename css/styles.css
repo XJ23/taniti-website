@@ -146,8 +146,8 @@ hr {
   width: 90%;
   padding: 10px;
   font-size: 14px;
-  justify-self: center;
-  margin-top: 40px;
+  margin: 40px auto 0;
+  box-sizing: border-box;
 }
 
 .grid-footer a {
