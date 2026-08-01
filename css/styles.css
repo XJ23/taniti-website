@@ -74,6 +74,12 @@ hr {
     border-radius: 10px;
 }
 
+body {
+  min-height: 95vh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+}
+
 .active {
   border-radius: 10px;
   background-color: #BDBDBD;
@@ -146,7 +152,7 @@ hr {
   width: 90%;
   padding: 10px;
   font-size: 14px;
-  margin: 40px auto 0;
+  margin: 20px auto 0;
   box-sizing: border-box;
 }
 
